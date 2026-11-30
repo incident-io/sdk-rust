@@ -11,7 +11,7 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// AlertRuleActionV3 : One action a branch takes. Set type, and the object of the same name with the action's parameters. An investigate action has no parameters.
+/// AlertRuleActionV3 : One action a branch takes. Set type, and the object of the same name with the action's parameters.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct AlertRuleActionV3 {
@@ -58,8 +58,6 @@ pub enum Type {
     PostMicrosoftTeams,
     #[serde(rename = "create_incident")]
     CreateIncident,
-    #[serde(rename = "investigate")]
-    Investigate,
     /// A value this build of the SDK does not know about.
     ///
     /// The API adds enum values as a backwards-compatible change. This holds
