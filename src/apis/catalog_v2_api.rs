@@ -470,7 +470,7 @@ pub async fn catalog_v2_create_type(
     }
 }
 
-/// Archives a catalog entry.
+/// Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
 #[deprecated]
 pub async fn catalog_v2_destroy_entry(
     configuration: &configuration::Configuration,

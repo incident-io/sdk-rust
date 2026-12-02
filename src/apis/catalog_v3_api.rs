@@ -428,7 +428,7 @@ pub enum CatalogV3UpdateTypeSchemaError {
     UnknownValue(serde_json::Value),
 }
 
-/// Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don't exist, are already archived, or belong to a different catalog type are skipped and don't fail the request. If any of the entries set attributes that you don't have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived.
+/// Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don't exist, are already archived, or belong to a different catalog type are skipped and don't fail the request. If any of the entries set attributes that you don't have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert rules depend on any of the entries, the request fails with a 422 that lists those rules, and no entries are archived.
 pub async fn catalog_v3_bulk_archive_entries(
     configuration: &configuration::Configuration,
     params: CatalogV3BulkArchiveEntriesParams,
@@ -612,7 +612,7 @@ pub async fn catalog_v3_create_type(
     }
 }
 
-/// Archives a catalog entry.
+/// Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
 pub async fn catalog_v3_destroy_entry(
     configuration: &configuration::Configuration,
     params: CatalogV3DestroyEntryParams,
