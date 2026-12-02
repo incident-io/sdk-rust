@@ -11,11 +11,11 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// EscalationPriorityV2 : The priority associated with this escalation.
+/// EscalationPriorityV2 : The escalation urgency this escalation pages with. This used to be the alert priority.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct EscalationPriorityV2 {
-    /// The human readable label for this priority
+    /// The name of the escalation urgency this escalation pages with
     #[serde(rename = "name")]
     pub name: String,
 }

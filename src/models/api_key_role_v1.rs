@@ -118,6 +118,8 @@ pub enum Name {
     PoliciesViewer,
     #[serde(rename = "policy_findings_manage")]
     PolicyFindingsManage,
+    #[serde(rename = "private_policies_editor")]
+    PrivatePoliciesEditor,
     #[serde(rename = "pay_reports_viewer")]
     PayReportsViewer,
     #[serde(rename = "pay_reports_editor")]
