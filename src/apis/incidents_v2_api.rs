@@ -97,6 +97,7 @@ pub struct IncidentsV2ShowParams {
 pub enum IncidentsV2ConnectExternalIssueError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -118,6 +119,7 @@ pub enum IncidentsV2ConnectExternalIssueError {
 pub enum IncidentsV2CreateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -139,6 +141,7 @@ pub enum IncidentsV2CreateError {
 pub enum IncidentsV2EditError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -160,6 +163,7 @@ pub enum IncidentsV2EditError {
 pub enum IncidentsV2ImportPostmortemDocumentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -181,6 +185,7 @@ pub enum IncidentsV2ImportPostmortemDocumentError {
 pub enum IncidentsV2ListError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -202,6 +207,7 @@ pub enum IncidentsV2ListError {
 pub enum IncidentsV2ShowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -860,6 +866,7 @@ impl IncidentsV2ConnectExternalIssueError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -886,6 +893,7 @@ impl IncidentsV2CreateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -912,6 +920,7 @@ impl IncidentsV2EditError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -938,6 +947,7 @@ impl IncidentsV2ImportPostmortemDocumentError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -964,6 +974,7 @@ impl IncidentsV2ListError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -990,6 +1001,7 @@ impl IncidentsV2ShowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

@@ -47,6 +47,7 @@ pub struct IncidentAttachmentsV1ListParams {
 pub enum IncidentAttachmentsV1CreateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -68,6 +69,7 @@ pub enum IncidentAttachmentsV1CreateError {
 pub enum IncidentAttachmentsV1DeleteError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -89,6 +91,7 @@ pub enum IncidentAttachmentsV1DeleteError {
 pub enum IncidentAttachmentsV1ListError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -342,6 +345,7 @@ impl IncidentAttachmentsV1CreateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -368,6 +372,7 @@ impl IncidentAttachmentsV1DeleteError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -394,6 +399,7 @@ impl IncidentAttachmentsV1ListError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

@@ -69,6 +69,7 @@ pub struct IncidentTemplatesV1ValidateParams {
 pub enum IncidentTemplatesV1CreateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -90,6 +91,7 @@ pub enum IncidentTemplatesV1CreateError {
 pub enum IncidentTemplatesV1DestroyError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -111,6 +113,7 @@ pub enum IncidentTemplatesV1DestroyError {
 pub enum IncidentTemplatesV1ListError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -132,6 +135,7 @@ pub enum IncidentTemplatesV1ListError {
 pub enum IncidentTemplatesV1ShowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -153,6 +157,7 @@ pub enum IncidentTemplatesV1ShowError {
 pub enum IncidentTemplatesV1UpdateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -174,6 +179,7 @@ pub enum IncidentTemplatesV1UpdateError {
 pub enum IncidentTemplatesV1ValidateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -643,6 +649,7 @@ impl IncidentTemplatesV1CreateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -669,6 +676,7 @@ impl IncidentTemplatesV1DestroyError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -695,6 +703,7 @@ impl IncidentTemplatesV1ListError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -721,6 +730,7 @@ impl IncidentTemplatesV1ShowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -747,6 +757,7 @@ impl IncidentTemplatesV1UpdateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -773,6 +784,7 @@ impl IncidentTemplatesV1ValidateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

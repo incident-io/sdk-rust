@@ -54,6 +54,8 @@ pub enum Type {
     AuthenticationError,
     #[serde(rename = "resource_forbidden")]
     ResourceForbidden,
+    #[serde(rename = "payment_required")]
+    PaymentRequired,
     #[serde(rename = "not_found")]
     NotFound,
     #[serde(rename = "not_acceptable")]

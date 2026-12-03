@@ -145,6 +145,7 @@ pub struct CallRoutesV2UpdateOptionParams {
 pub enum CallRoutesV2CreateAllowedCallerError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -166,6 +167,7 @@ pub enum CallRoutesV2CreateAllowedCallerError {
 pub enum CallRoutesV2CreateOptionError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -187,6 +189,7 @@ pub enum CallRoutesV2CreateOptionError {
 pub enum CallRoutesV2DestroyAllowedCallerError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -208,6 +211,7 @@ pub enum CallRoutesV2DestroyAllowedCallerError {
 pub enum CallRoutesV2DestroyOptionError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -229,6 +233,7 @@ pub enum CallRoutesV2DestroyOptionError {
 pub enum CallRoutesV2ListError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -250,6 +255,7 @@ pub enum CallRoutesV2ListError {
 pub enum CallRoutesV2ListAllowedCallersError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -271,6 +277,7 @@ pub enum CallRoutesV2ListAllowedCallersError {
 pub enum CallRoutesV2ListOptionsError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -292,6 +299,7 @@ pub enum CallRoutesV2ListOptionsError {
 pub enum CallRoutesV2ShowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -313,6 +321,7 @@ pub enum CallRoutesV2ShowError {
 pub enum CallRoutesV2ShowAllowedCallerError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -334,6 +343,7 @@ pub enum CallRoutesV2ShowAllowedCallerError {
 pub enum CallRoutesV2ShowOptionError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -355,6 +365,7 @@ pub enum CallRoutesV2ShowOptionError {
 pub enum CallRoutesV2UpdateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -376,6 +387,7 @@ pub enum CallRoutesV2UpdateError {
 pub enum CallRoutesV2UpdateAllowedCallerError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -397,6 +409,7 @@ pub enum CallRoutesV2UpdateAllowedCallerError {
 pub enum CallRoutesV2UpdateOptionError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -1463,6 +1476,7 @@ impl CallRoutesV2CreateAllowedCallerError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1489,6 +1503,7 @@ impl CallRoutesV2CreateOptionError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1515,6 +1530,7 @@ impl CallRoutesV2DestroyAllowedCallerError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1541,6 +1557,7 @@ impl CallRoutesV2DestroyOptionError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1567,6 +1584,7 @@ impl CallRoutesV2ListError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1593,6 +1611,7 @@ impl CallRoutesV2ListAllowedCallersError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1619,6 +1638,7 @@ impl CallRoutesV2ListOptionsError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1645,6 +1665,7 @@ impl CallRoutesV2ShowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1671,6 +1692,7 @@ impl CallRoutesV2ShowAllowedCallerError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1697,6 +1719,7 @@ impl CallRoutesV2ShowOptionError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1723,6 +1746,7 @@ impl CallRoutesV2UpdateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1749,6 +1773,7 @@ impl CallRoutesV2UpdateAllowedCallerError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1775,6 +1800,7 @@ impl CallRoutesV2UpdateOptionError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

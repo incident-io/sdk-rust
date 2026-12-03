@@ -158,6 +158,7 @@ pub struct PayConfigsV2UpdateWeeklyRuleParams {
 pub enum PayConfigsV2CreateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -179,6 +180,7 @@ pub enum PayConfigsV2CreateError {
 pub enum PayConfigsV2CreateOneOffRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -200,6 +202,7 @@ pub enum PayConfigsV2CreateOneOffRuleError {
 pub enum PayConfigsV2CreateWeeklyRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -221,6 +224,7 @@ pub enum PayConfigsV2CreateWeeklyRuleError {
 pub enum PayConfigsV2DestroyError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -242,6 +246,7 @@ pub enum PayConfigsV2DestroyError {
 pub enum PayConfigsV2DestroyOneOffRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -263,6 +268,7 @@ pub enum PayConfigsV2DestroyOneOffRuleError {
 pub enum PayConfigsV2DestroyWeeklyRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -284,6 +290,7 @@ pub enum PayConfigsV2DestroyWeeklyRuleError {
 pub enum PayConfigsV2ListError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -305,6 +312,7 @@ pub enum PayConfigsV2ListError {
 pub enum PayConfigsV2ListOneOffRulesError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -326,6 +334,7 @@ pub enum PayConfigsV2ListOneOffRulesError {
 pub enum PayConfigsV2ListWeeklyRulesError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -347,6 +356,7 @@ pub enum PayConfigsV2ListWeeklyRulesError {
 pub enum PayConfigsV2ShowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -368,6 +378,7 @@ pub enum PayConfigsV2ShowError {
 pub enum PayConfigsV2ShowOneOffRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -389,6 +400,7 @@ pub enum PayConfigsV2ShowOneOffRuleError {
 pub enum PayConfigsV2ShowWeeklyRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -410,6 +422,7 @@ pub enum PayConfigsV2ShowWeeklyRuleError {
 pub enum PayConfigsV2UpdateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -431,6 +444,7 @@ pub enum PayConfigsV2UpdateError {
 pub enum PayConfigsV2UpdateOneOffRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -452,6 +466,7 @@ pub enum PayConfigsV2UpdateOneOffRuleError {
 pub enum PayConfigsV2UpdateWeeklyRuleError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -1635,6 +1650,7 @@ impl PayConfigsV2CreateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1661,6 +1677,7 @@ impl PayConfigsV2CreateOneOffRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1687,6 +1704,7 @@ impl PayConfigsV2CreateWeeklyRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1713,6 +1731,7 @@ impl PayConfigsV2DestroyError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1739,6 +1758,7 @@ impl PayConfigsV2DestroyOneOffRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1765,6 +1785,7 @@ impl PayConfigsV2DestroyWeeklyRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1791,6 +1812,7 @@ impl PayConfigsV2ListError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1817,6 +1839,7 @@ impl PayConfigsV2ListOneOffRulesError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1843,6 +1866,7 @@ impl PayConfigsV2ListWeeklyRulesError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1869,6 +1893,7 @@ impl PayConfigsV2ShowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1895,6 +1920,7 @@ impl PayConfigsV2ShowOneOffRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1921,6 +1947,7 @@ impl PayConfigsV2ShowWeeklyRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1947,6 +1974,7 @@ impl PayConfigsV2UpdateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1973,6 +2001,7 @@ impl PayConfigsV2UpdateOneOffRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -1999,6 +2028,7 @@ impl PayConfigsV2UpdateWeeklyRuleError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

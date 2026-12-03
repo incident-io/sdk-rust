@@ -323,6 +323,9 @@ docs/AuditLogsAlertChatMessageTemplateDeletedV1.md
 docs/AuditLogsAlertChatMessageTemplateDeletedV2.md
 docs/AuditLogsAlertChatMessageTemplateUpdatedV1.md
 docs/AuditLogsAlertChatMessageTemplateUpdatedV2.md
+docs/AuditLogsAlertGroupingPreferenceCreatedV1.md
+docs/AuditLogsAlertGroupingPreferenceDeletedV1.md
+docs/AuditLogsAlertGroupingPreferenceUpdatedV1.md
 docs/AuditLogsAlertPriorityCreatedV1.md
 docs/AuditLogsAlertPriorityCreatedV2.md
 docs/AuditLogsAlertPriorityDeletedV1.md
@@ -337,6 +340,9 @@ docs/AuditLogsAlertRouteDeletedV1.md
 docs/AuditLogsAlertRouteDeletedV2.md
 docs/AuditLogsAlertRouteUpdatedV1.md
 docs/AuditLogsAlertRouteUpdatedV2.md
+docs/AuditLogsAlertRuleCreatedV1.md
+docs/AuditLogsAlertRuleDeletedV1.md
+docs/AuditLogsAlertRuleUpdatedV1.md
 docs/AuditLogsAlertSchemaUpdatedV1.md
 docs/AuditLogsAlertSchemaUpdatedV2.md
 docs/AuditLogsAlertScrubbedV1.md
@@ -2005,6 +2011,9 @@ src/models/audit_logs_alert_chat_message_template_deleted_v1.rs
 src/models/audit_logs_alert_chat_message_template_deleted_v2.rs
 src/models/audit_logs_alert_chat_message_template_updated_v1.rs
 src/models/audit_logs_alert_chat_message_template_updated_v2.rs
+src/models/audit_logs_alert_grouping_preference_created_v1.rs
+src/models/audit_logs_alert_grouping_preference_deleted_v1.rs
+src/models/audit_logs_alert_grouping_preference_updated_v1.rs
 src/models/audit_logs_alert_priority_created_v1.rs
 src/models/audit_logs_alert_priority_created_v2.rs
 src/models/audit_logs_alert_priority_deleted_v1.rs
@@ -2019,6 +2028,9 @@ src/models/audit_logs_alert_route_deleted_v1.rs
 src/models/audit_logs_alert_route_deleted_v2.rs
 src/models/audit_logs_alert_route_updated_v1.rs
 src/models/audit_logs_alert_route_updated_v2.rs
+src/models/audit_logs_alert_rule_created_v1.rs
+src/models/audit_logs_alert_rule_deleted_v1.rs
+src/models/audit_logs_alert_rule_updated_v1.rs
 src/models/audit_logs_alert_schema_updated_v1.rs
 src/models/audit_logs_alert_schema_updated_v2.rs
 src/models/audit_logs_alert_scrubbed_v1.rs

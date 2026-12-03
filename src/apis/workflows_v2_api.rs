@@ -63,6 +63,7 @@ pub struct WorkflowsV2ListWorkflowsParams {}
 pub enum WorkflowsV2CreateWorkflowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -84,6 +85,7 @@ pub enum WorkflowsV2CreateWorkflowError {
 pub enum WorkflowsV2DestroyWorkflowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -105,6 +107,7 @@ pub enum WorkflowsV2DestroyWorkflowError {
 pub enum WorkflowsV2ListWorkflowsError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -126,6 +129,7 @@ pub enum WorkflowsV2ListWorkflowsError {
 pub enum WorkflowsV2ShowWorkflowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -147,6 +151,7 @@ pub enum WorkflowsV2ShowWorkflowError {
 pub enum WorkflowsV2UpdateWorkflowError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -532,6 +537,7 @@ impl WorkflowsV2CreateWorkflowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -558,6 +564,7 @@ impl WorkflowsV2DestroyWorkflowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -584,6 +591,7 @@ impl WorkflowsV2ListWorkflowsError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -610,6 +618,7 @@ impl WorkflowsV2ShowWorkflowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -636,6 +645,7 @@ impl WorkflowsV2UpdateWorkflowError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

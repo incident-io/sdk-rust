@@ -198,6 +198,7 @@ pub struct StatusPagesV2UpdateStatusPageMaintenanceParams {
 pub enum StatusPagesV2CreateStatusPageIncidentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -219,6 +220,7 @@ pub enum StatusPagesV2CreateStatusPageIncidentError {
 pub enum StatusPagesV2CreateStatusPageIncidentUpdateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -240,6 +242,7 @@ pub enum StatusPagesV2CreateStatusPageIncidentUpdateError {
 pub enum StatusPagesV2CreateStatusPageMaintenanceError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -261,6 +264,7 @@ pub enum StatusPagesV2CreateStatusPageMaintenanceError {
 pub enum StatusPagesV2CreateStatusPageMaintenanceUpdateError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -282,6 +286,7 @@ pub enum StatusPagesV2CreateStatusPageMaintenanceUpdateError {
 pub enum StatusPagesV2CreateStatusPageRetrospectiveIncidentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -303,6 +308,7 @@ pub enum StatusPagesV2CreateStatusPageRetrospectiveIncidentError {
 pub enum StatusPagesV2DeleteStatusPageMaintenanceError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -324,6 +330,7 @@ pub enum StatusPagesV2DeleteStatusPageMaintenanceError {
 pub enum StatusPagesV2ListStatusPageIncidentsError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -345,6 +352,7 @@ pub enum StatusPagesV2ListStatusPageIncidentsError {
 pub enum StatusPagesV2ListStatusPageMaintenancesError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -366,6 +374,7 @@ pub enum StatusPagesV2ListStatusPageMaintenancesError {
 pub enum StatusPagesV2ListStatusPagesError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -387,6 +396,7 @@ pub enum StatusPagesV2ListStatusPagesError {
 pub enum StatusPagesV2ShowStatusPageError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -408,6 +418,7 @@ pub enum StatusPagesV2ShowStatusPageError {
 pub enum StatusPagesV2ShowStatusPageComponentAvailabilityError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -429,6 +440,7 @@ pub enum StatusPagesV2ShowStatusPageComponentAvailabilityError {
 pub enum StatusPagesV2ShowStatusPageCustomerPageError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -450,6 +462,7 @@ pub enum StatusPagesV2ShowStatusPageCustomerPageError {
 pub enum StatusPagesV2ShowStatusPageIncidentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -471,6 +484,7 @@ pub enum StatusPagesV2ShowStatusPageIncidentError {
 pub enum StatusPagesV2ShowStatusPageMaintenanceError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -492,6 +506,7 @@ pub enum StatusPagesV2ShowStatusPageMaintenanceError {
 pub enum StatusPagesV2ShowStatusPageStructureError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -513,6 +528,7 @@ pub enum StatusPagesV2ShowStatusPageStructureError {
 pub enum StatusPagesV2UpdateStatusPageIncidentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -534,6 +550,7 @@ pub enum StatusPagesV2UpdateStatusPageIncidentError {
 pub enum StatusPagesV2UpdateStatusPageMaintenanceError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -2073,6 +2090,7 @@ impl StatusPagesV2CreateStatusPageIncidentError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2099,6 +2117,7 @@ impl StatusPagesV2CreateStatusPageIncidentUpdateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2125,6 +2144,7 @@ impl StatusPagesV2CreateStatusPageMaintenanceError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2151,6 +2171,7 @@ impl StatusPagesV2CreateStatusPageMaintenanceUpdateError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2177,6 +2198,7 @@ impl StatusPagesV2CreateStatusPageRetrospectiveIncidentError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2203,6 +2225,7 @@ impl StatusPagesV2DeleteStatusPageMaintenanceError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2229,6 +2252,7 @@ impl StatusPagesV2ListStatusPageIncidentsError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2255,6 +2279,7 @@ impl StatusPagesV2ListStatusPageMaintenancesError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2281,6 +2306,7 @@ impl StatusPagesV2ListStatusPagesError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2307,6 +2333,7 @@ impl StatusPagesV2ShowStatusPageError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2333,6 +2360,7 @@ impl StatusPagesV2ShowStatusPageComponentAvailabilityError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2359,6 +2387,7 @@ impl StatusPagesV2ShowStatusPageCustomerPageError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2385,6 +2414,7 @@ impl StatusPagesV2ShowStatusPageIncidentError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2411,6 +2441,7 @@ impl StatusPagesV2ShowStatusPageMaintenanceError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2437,6 +2468,7 @@ impl StatusPagesV2ShowStatusPageStructureError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2463,6 +2495,7 @@ impl StatusPagesV2UpdateStatusPageIncidentError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),
@@ -2489,6 +2522,7 @@ impl StatusPagesV2UpdateStatusPageMaintenanceError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

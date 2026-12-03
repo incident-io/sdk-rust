@@ -29,6 +29,7 @@ pub struct TelemetryV2UpdateDataSourceParams {
 pub enum TelemetryV2UpdateDataSourceError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
     Status403(models::ErrorResponse),
     Status404(models::ErrorResponse),
     Status405(models::ErrorResponse),
@@ -139,6 +140,7 @@ impl TelemetryV2UpdateDataSourceError {
         match status {
             400 => Self::Status400(body),
             401 => Self::Status401(body),
+            402 => Self::Status402(body),
             403 => Self::Status403(body),
             404 => Self::Status404(body),
             405 => Self::Status405(body),

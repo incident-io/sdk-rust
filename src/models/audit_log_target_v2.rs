@@ -53,6 +53,10 @@ pub enum Type {
     AlertChatMessageTemplate,
     #[serde(rename = "alert_route")]
     AlertRoute,
+    #[serde(rename = "alert_rule")]
+    AlertRule,
+    #[serde(rename = "alert_grouping_preference")]
+    AlertGroupingPreference,
     #[serde(rename = "alert_schema")]
     AlertSchema,
     #[serde(rename = "alert_source")]
