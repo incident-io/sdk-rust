@@ -41,6 +41,10 @@ impl AuditLogTargetV2 {
 #[derive(Clone, Debug, Eq, PartialEq, Hash, Serialize, Deserialize)]
 #[non_exhaustive]
 pub enum Type {
+    #[serde(rename = "access_grant")]
+    AccessGrant,
+    #[serde(rename = "access_grant_setting")]
+    AccessGrantSetting,
     #[serde(rename = "api_key")]
     ApiKey,
     #[serde(rename = "alert")]
@@ -187,6 +191,12 @@ pub enum Type {
     StatusPageSubPage,
     #[serde(rename = "status_page_template")]
     StatusPageTemplate,
+    #[serde(rename = "status_page_approval_rule")]
+    StatusPageApprovalRule,
+    #[serde(rename = "status_page_incident")]
+    StatusPageIncident,
+    #[serde(rename = "status_page_incident_update")]
+    StatusPageIncidentUpdate,
     #[serde(rename = "team_settings")]
     TeamSettings,
     #[serde(rename = "telemetry_data_source")]
@@ -216,7 +226,7 @@ pub enum Type {
 
 impl Default for Type {
     fn default() -> Type {
-        Self::ApiKey
+        Self::AccessGrant
     }
 }
 
