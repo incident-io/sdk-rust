@@ -153,6 +153,8 @@ pub enum RoleNames {
     UsersViewer,
     #[serde(rename = "access_control_manage")]
     AccessControlManage,
+    #[serde(rename = "audit_logs_viewer")]
+    AuditLogsViewer,
     /// A value this build of the SDK does not know about.
     ///
     /// The API adds enum values as a backwards-compatible change. This holds
