@@ -424,7 +424,8 @@ pub enum CallRoutesV2UpdateOptionError {
     UnknownValue(serde_json::Value),
 }
 
-/// Allow a number to call this route.
+/// Deprecated: use <code>POST /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  Allow a number to call this route.
+#[deprecated]
 pub async fn call_routes_v2_create_allowed_caller(
     configuration: &configuration::Configuration,
     params: CallRoutesV2CreateAllowedCallerParams,
@@ -482,7 +483,8 @@ pub async fn call_routes_v2_create_allowed_caller(
     }
 }
 
-/// Add an option to a call route's phone-tree menu.  Callers hear the menu instead of being routed down the route's own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
+/// Deprecated: use <code>POST /v3/call_routes/{call_route_id}/options</code> instead.  Add an option to a call route's phone-tree menu.  Callers hear the menu instead of being routed down the route's own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
+#[deprecated]
 pub async fn call_routes_v2_create_option(
     configuration: &configuration::Configuration,
     params: CallRoutesV2CreateOptionParams,
@@ -536,7 +538,8 @@ pub async fn call_routes_v2_create_option(
     }
 }
 
-/// Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
+/// Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
+#[deprecated]
 pub async fn call_routes_v2_destroy_allowed_caller(
     configuration: &configuration::Configuration,
     params: CallRoutesV2DestroyAllowedCallerParams,
@@ -580,7 +583,8 @@ pub async fn call_routes_v2_destroy_allowed_caller(
     }
 }
 
-/// Remove an option from a call route's phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
+/// Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Remove an option from a call route's phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
+#[deprecated]
 pub async fn call_routes_v2_destroy_option(
     configuration: &configuration::Configuration,
     params: CallRoutesV2DestroyOptionParams,
@@ -623,7 +627,8 @@ pub async fn call_routes_v2_destroy_option(
     }
 }
 
-/// List all call routes for this organisation.
+/// Deprecated: use <code>GET /v3/call_routes</code> instead.  List all call routes for this organisation.
+#[deprecated]
 pub async fn call_routes_v2_list(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ListParams,
@@ -676,7 +681,8 @@ pub async fn call_routes_v2_list(
     }
 }
 
-/// List the numbers allowed to call a route.
+/// Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  List the numbers allowed to call a route.
+#[deprecated]
 pub async fn call_routes_v2_list_allowed_callers(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ListAllowedCallersParams,
@@ -729,7 +735,8 @@ pub async fn call_routes_v2_list_allowed_callers(
     }
 }
 
-/// List a call route's phone-tree options, in the order callers hear them.
+/// Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options</code> instead.  List a call route's phone-tree options, in the order callers hear them.
+#[deprecated]
 pub async fn call_routes_v2_list_options(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ListOptionsParams,
@@ -780,7 +787,8 @@ pub async fn call_routes_v2_list_options(
     }
 }
 
-/// Show a single call route.
+/// Deprecated: use <code>GET /v3/call_routes/{id}</code> instead.  Show a single call route.
+#[deprecated]
 pub async fn call_routes_v2_show(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ShowParams,
@@ -831,7 +839,8 @@ pub async fn call_routes_v2_show(
     }
 }
 
-/// Show a single allowed caller.
+/// Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Show a single allowed caller.
+#[deprecated]
 pub async fn call_routes_v2_show_allowed_caller(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ShowAllowedCallerParams,
@@ -884,7 +893,8 @@ pub async fn call_routes_v2_show_allowed_caller(
     }
 }
 
-/// Show a single phone-tree option.
+/// Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Show a single phone-tree option.
+#[deprecated]
 pub async fn call_routes_v2_show_option(
     configuration: &configuration::Configuration,
     params: CallRoutesV2ShowOptionParams,
@@ -936,7 +946,8 @@ pub async fn call_routes_v2_show_option(
     }
 }
 
-/// Replace a call route's configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
+/// Deprecated: use <code>PUT /v3/call_routes/{id}</code> instead.  Replace a call route's configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
+#[deprecated]
 pub async fn call_routes_v2_update(
     configuration: &configuration::Configuration,
     params: CallRoutesV2UpdateParams,
@@ -988,7 +999,8 @@ pub async fn call_routes_v2_update(
     }
 }
 
-/// Replace an allowed caller's number and label.
+/// Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Replace an allowed caller's number and label.
+#[deprecated]
 pub async fn call_routes_v2_update_allowed_caller(
     configuration: &configuration::Configuration,
     params: CallRoutesV2UpdateAllowedCallerParams,
@@ -1045,7 +1057,8 @@ pub async fn call_routes_v2_update_allowed_caller(
     }
 }
 
-/// Replace a phone-tree option.  Two live options can't share a digit, so moving an option onto a digit the menu already uses is rejected.
+/// Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Replace a phone-tree option.  Two live options can't share a digit, so moving an option onto a digit the menu already uses is rejected.
+#[deprecated]
 pub async fn call_routes_v2_update_option(
     configuration: &configuration::Configuration,
     params: CallRoutesV2UpdateOptionParams,

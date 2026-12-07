@@ -11,7 +11,7 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// EscalationPriorityV2 : The escalation urgency this escalation pages with. This used to be the alert priority.
+/// EscalationPriorityV2 : Deprecated: use urgency in Escalations V3 or the _v2 escalation webhooks. The escalation urgency this escalation pages with. This used to be the alert priority.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct EscalationPriorityV2 {

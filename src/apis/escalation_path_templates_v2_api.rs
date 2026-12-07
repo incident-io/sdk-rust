@@ -167,7 +167,8 @@ pub enum EscalationPathTemplatesV2UpdateError {
     UnknownValue(serde_json::Value),
 }
 
-/// Create a new escalation path template.
+/// Deprecated: use <code>POST /v3/escalation_path_templates</code> instead.  Create a new escalation path template.
+#[deprecated]
 pub async fn escalation_path_templates_v2_create(
     configuration: &configuration::Configuration,
     params: EscalationPathTemplatesV2CreateParams,
@@ -221,7 +222,8 @@ pub async fn escalation_path_templates_v2_create(
     }
 }
 
-/// Archives a particular escalation path template.
+/// Deprecated: use <code>DELETE /v3/escalation_path_templates/{id}</code> instead.  Archives a particular escalation path template.
+#[deprecated]
 pub async fn escalation_path_templates_v2_destroy(
     configuration: &configuration::Configuration,
     params: EscalationPathTemplatesV2DestroyParams,
@@ -264,7 +266,8 @@ pub async fn escalation_path_templates_v2_destroy(
     }
 }
 
-/// List active escalation path templates.
+/// Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any template branches on escalation urgency.  List active escalation path templates.
+#[deprecated]
 pub async fn escalation_path_templates_v2_list(
     configuration: &configuration::Configuration,
     params: EscalationPathTemplatesV2ListParams,
@@ -321,7 +324,8 @@ pub async fn escalation_path_templates_v2_list(
     }
 }
 
-/// Show a particular escalation path template.
+/// Deprecated: use <code>GET /v3/escalation_path_templates/{id}</code> instead. Returns a 409 for a template that branches on escalation urgency.  Show a particular escalation path template.
+#[deprecated]
 pub async fn escalation_path_templates_v2_show(
     configuration: &configuration::Configuration,
     params: EscalationPathTemplatesV2ShowParams,
@@ -373,7 +377,8 @@ pub async fn escalation_path_templates_v2_show(
     }
 }
 
-/// Update a particular escalation path template.
+/// Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.  Update a particular escalation path template.
+#[deprecated]
 pub async fn escalation_path_templates_v2_update(
     configuration: &configuration::Configuration,
     params: EscalationPathTemplatesV2UpdateParams,

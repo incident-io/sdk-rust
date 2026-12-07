@@ -165,7 +165,8 @@ pub enum EscalationPathsV2UpdateError {
     UnknownValue(serde_json::Value),
 }
 
-/// Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+/// Deprecated: use <code>POST /v3/escalation_paths</code> instead.  Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+#[deprecated]
 pub async fn escalation_paths_v2_create(
     configuration: &configuration::Configuration,
     params: EscalationPathsV2CreateParams,
@@ -215,7 +216,8 @@ pub async fn escalation_paths_v2_create(
     }
 }
 
-/// Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+/// Deprecated: use <code>DELETE /v3/escalation_paths/{id}</code> instead.  Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+#[deprecated]
 pub async fn escalation_paths_v2_destroy(
     configuration: &configuration::Configuration,
     params: EscalationPathsV2DestroyParams,
@@ -257,7 +259,8 @@ pub async fn escalation_paths_v2_destroy(
     }
 }
 
-/// List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals.
+/// Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on escalation urgency.  List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals.
+#[deprecated]
 pub async fn escalation_paths_v2_list(
     configuration: &configuration::Configuration,
     params: EscalationPathsV2ListParams,
@@ -310,7 +313,8 @@ pub async fn escalation_paths_v2_list(
     }
 }
 
-/// Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+/// Deprecated: use <code>GET /v3/escalation_paths/{id}</code> instead. Returns a 409 for a path that branches on escalation urgency.  Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+#[deprecated]
 pub async fn escalation_paths_v2_show(
     configuration: &configuration::Configuration,
     params: EscalationPathsV2ShowParams,
@@ -361,7 +365,8 @@ pub async fn escalation_paths_v2_show(
     }
 }
 
-/// Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+/// Deprecated: use <code>PUT /v3/escalation_paths/{id}</code> instead.  Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path.
+#[deprecated]
 pub async fn escalation_paths_v2_update(
     configuration: &configuration::Configuration,
     params: EscalationPathsV2UpdateParams,
