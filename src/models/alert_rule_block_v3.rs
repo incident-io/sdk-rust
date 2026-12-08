@@ -18,6 +18,9 @@ pub struct AlertRuleBlockV3 {
     /// One or two branches: an if branch, and optionally an else branch with no condition groups
     #[serde(rename = "branches")]
     pub branches: Vec<models::AlertRuleBranchV3>,
+    /// Whether the block runs. A disabled block is kept, but never matches an alert.
+    #[serde(rename = "enabled")]
+    pub enabled: bool,
     /// Identifier for this block, unique within the set. Choose a readable key and send the same one on every update, so the block keeps its identity.
     #[serde(rename = "id")]
     pub id: String,
@@ -45,6 +48,13 @@ impl AlertRuleBlockV3 {
     #[must_use]
     pub fn set_branches(mut self, value: Vec<models::AlertRuleBranchV3>) -> Self {
         self.branches = value;
+        self
+    }
+
+    /// Sets `enabled`.
+    #[must_use]
+    pub fn set_enabled(mut self, value: bool) -> Self {
+        self.enabled = value;
         self
     }
 

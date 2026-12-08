@@ -147,6 +147,7 @@ docs/AlertRoutesUpdateResultV3.md
 docs/AlertRoutesV2Api.md
 docs/AlertRoutesV3Api.md
 docs/AlertRuleActionV3.md
+docs/AlertRuleBlockPayloadV3.md
 docs/AlertRuleBlockV3.md
 docs/AlertRuleBranchV3.md
 docs/AlertRuleCreateIncidentActionV3.md
@@ -1928,6 +1929,7 @@ src/models/alert_routes_update_payload_v3.rs
 src/models/alert_routes_update_result_v2.rs
 src/models/alert_routes_update_result_v3.rs
 src/models/alert_rule_action_v3.rs
+src/models/alert_rule_block_payload_v3.rs
 src/models/alert_rule_block_v3.rs
 src/models/alert_rule_branch_v3.rs
 src/models/alert_rule_create_incident_action_v3.rs

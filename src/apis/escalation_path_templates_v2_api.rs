@@ -266,7 +266,7 @@ pub async fn escalation_path_templates_v2_destroy(
     }
 }
 
-/// Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any template branches on escalation urgency.  List active escalation path templates.
+/// Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Leaves out any template that branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET /v3/escalation_path_templates</code> to see every template.  List active escalation path templates.
 #[deprecated]
 pub async fn escalation_path_templates_v2_list(
     configuration: &configuration::Configuration,

@@ -14,9 +14,9 @@ use serde::{Deserialize, Serialize};
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct AlertRulesCreatePayloadV3 {
-    /// The blocks of rules, in order. Every block runs for an alert.
+    /// The blocks of rules, in order. Every enabled block runs for an alert.
     #[serde(rename = "blocks")]
-    pub blocks: Vec<models::AlertRuleBlockV3>,
+    pub blocks: Vec<models::AlertRuleBlockPayloadV3>,
     /// Expressions the blocks' conditions and actions reference. Omit it when the rules use none.
     #[serde(rename = "expressions", skip_serializing_if = "Option::is_none")]
     pub expressions: Option<Vec<models::ExpressionPayloadV3>>,
@@ -31,7 +31,10 @@ pub struct AlertRulesCreatePayloadV3 {
 }
 
 impl AlertRulesCreatePayloadV3 {
-    pub fn new(blocks: Vec<models::AlertRuleBlockV3>, kind: Kind) -> AlertRulesCreatePayloadV3 {
+    pub fn new(
+        blocks: Vec<models::AlertRuleBlockPayloadV3>,
+        kind: Kind,
+    ) -> AlertRulesCreatePayloadV3 {
         AlertRulesCreatePayloadV3 {
             blocks,
             expressions: None,
@@ -71,7 +74,7 @@ impl Default for Kind {
 impl AlertRulesCreatePayloadV3 {
     /// Sets `blocks`.
     #[must_use]
-    pub fn set_blocks(mut self, value: Vec<models::AlertRuleBlockV3>) -> Self {
+    pub fn set_blocks(mut self, value: Vec<models::AlertRuleBlockPayloadV3>) -> Self {
         self.blocks = value;
         self
     }

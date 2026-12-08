@@ -15,7 +15,7 @@ use serde::{Deserialize, Serialize};
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct AlertRuleSetV3 {
-    /// The blocks of rules, in order. Every block runs for an alert.
+    /// The blocks of rules, in order. Every enabled block runs for an alert.
     #[serde(rename = "blocks")]
     pub blocks: Vec<models::AlertRuleBlockV3>,
     /// When this set of rules was created

@@ -276,6 +276,8 @@ pub mod alert_routes_update_result_v3;
 pub use self::alert_routes_update_result_v3::AlertRoutesUpdateResultV3;
 pub mod alert_rule_action_v3;
 pub use self::alert_rule_action_v3::AlertRuleActionV3;
+pub mod alert_rule_block_payload_v3;
+pub use self::alert_rule_block_payload_v3::AlertRuleBlockPayloadV3;
 pub mod alert_rule_block_v3;
 pub use self::alert_rule_block_v3::AlertRuleBlockV3;
 pub mod alert_rule_branch_v3;

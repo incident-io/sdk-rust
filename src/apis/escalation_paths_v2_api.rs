@@ -259,7 +259,7 @@ pub async fn escalation_paths_v2_destroy(
     }
 }
 
-/// Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on escalation urgency.  List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals.
+/// Deprecated: use <code>GET /v3/escalation_paths</code> instead. Leaves out any path that branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET /v3/escalation_paths</code> to see every path.  List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals.
 #[deprecated]
 pub async fn escalation_paths_v2_list(
     configuration: &configuration::Configuration,
