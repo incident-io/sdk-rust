@@ -724,6 +724,7 @@ docs/AuditLogsStatusPageCreatedV1.md
 docs/AuditLogsStatusPageCreatedV2.md
 docs/AuditLogsStatusPageDeletedV1.md
 docs/AuditLogsStatusPageDeletedV2.md
+docs/AuditLogsStatusPageGuidanceConfigUpdatedV1.md
 docs/AuditLogsStatusPageIncidentUpdateApprovalBypassedV1.md
 docs/AuditLogsStatusPageIncidentUpdateApprovalRequestedV1.md
 docs/AuditLogsStatusPageIncidentUpdateApprovalRevokedV1.md
@@ -2500,6 +2501,7 @@ src/models/audit_logs_status_page_created_v1.rs
 src/models/audit_logs_status_page_created_v2.rs
 src/models/audit_logs_status_page_deleted_v1.rs
 src/models/audit_logs_status_page_deleted_v2.rs
+src/models/audit_logs_status_page_guidance_config_updated_v1.rs
 src/models/audit_logs_status_page_incident_update_approval_bypassed_v1.rs
 src/models/audit_logs_status_page_incident_update_approval_requested_v1.rs
 src/models/audit_logs_status_page_incident_update_approval_revoked_v1.rs

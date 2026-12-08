@@ -1418,6 +1418,8 @@ pub mod audit_logs_status_page_deleted_v1;
 pub use self::audit_logs_status_page_deleted_v1::AuditLogsStatusPageDeletedV1;
 pub mod audit_logs_status_page_deleted_v2;
 pub use self::audit_logs_status_page_deleted_v2::AuditLogsStatusPageDeletedV2;
+pub mod audit_logs_status_page_guidance_config_updated_v1;
+pub use self::audit_logs_status_page_guidance_config_updated_v1::AuditLogsStatusPageGuidanceConfigUpdatedV1;
 pub mod audit_logs_status_page_incident_update_approval_bypassed_v1;
 pub use self::audit_logs_status_page_incident_update_approval_bypassed_v1::AuditLogsStatusPageIncidentUpdateApprovalBypassedV1;
 pub mod audit_logs_status_page_incident_update_approval_requested_v1;
