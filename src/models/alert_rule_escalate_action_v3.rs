@@ -26,6 +26,9 @@ pub struct AlertRuleEscalateActionV3 {
         skip_serializing_if = "Option::is_none"
     )]
     pub grace_period_seconds: Option<i32>,
+    /// Page privately. A private escalation notifies only private Slack channels, and only the people it pages and people who can see its private incident can see it. A private alert makes it private anyway. A later escalation linked to a public incident is public. Omit it on update to keep the current value. Defaults to false.
+    #[serde(rename = "is_private", skip_serializing_if = "Option::is_none")]
+    pub is_private: Option<bool>,
     /// How an alert that joins a group pages. on_each_new_alert pages for every alert. on_priority_increase pages a target only when the alert's priority is above every live page the group already has to that target. Defaults to on_each_new_alert.
     #[serde(rename = "mode", skip_serializing_if = "Option::is_none")]
     pub mode: Option<Mode>,
@@ -42,6 +45,7 @@ impl AlertRuleEscalateActionV3 {
             auto_cancel: None,
             escalation_paths: None,
             grace_period_seconds: None,
+            is_private: None,
             mode: None,
             urgency: None,
             users: None,
@@ -92,6 +96,13 @@ impl AlertRuleEscalateActionV3 {
     #[must_use]
     pub fn set_grace_period_seconds(mut self, value: i32) -> Self {
         self.grace_period_seconds = Some(value);
+        self
+    }
+
+    /// Sets `is_private`.
+    #[must_use]
+    pub fn set_is_private(mut self, value: bool) -> Self {
+        self.is_private = Some(value);
         self
     }
 
