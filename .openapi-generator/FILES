@@ -269,6 +269,7 @@ docs/AuditLogInvestigationConfigUpdatedMetadataV2.md
 docs/AuditLogInvestigationTriggerMetadataV2.md
 docs/AuditLogIpAllowlistUpdatedMetadataV2.md
 docs/AuditLogMicrosoftEntraTenantLinkedMetadataV2.md
+docs/AuditLogMicrosoftEntraTenantUnlinkedMetadataV2.md
 docs/AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2.md
 docs/AuditLogMobileKeyArchivedMetadataV2.md
 docs/AuditLogMobileKeyCreatedMetadataV2.md
@@ -553,6 +554,7 @@ docs/AuditLogsMaintenanceWindowUpdatedV1.md
 docs/AuditLogsMaintenanceWindowUpdatedV2.md
 docs/AuditLogsMicrosoftEntraTenantLinkedV1.md
 docs/AuditLogsMicrosoftEntraTenantLinkedV2.md
+docs/AuditLogsMicrosoftEntraTenantUnlinkedV1.md
 docs/AuditLogsMobileIntuneEnabledSettingUpdatedV1.md
 docs/AuditLogsMobileIntuneEnabledSettingUpdatedV2.md
 docs/AuditLogsMobileKeyArchivedV1.md
@@ -2046,6 +2048,7 @@ src/models/audit_log_investigation_config_updated_metadata_v2.rs
 src/models/audit_log_investigation_trigger_metadata_v2.rs
 src/models/audit_log_ip_allowlist_updated_metadata_v2.rs
 src/models/audit_log_microsoft_entra_tenant_linked_metadata_v2.rs
+src/models/audit_log_microsoft_entra_tenant_unlinked_metadata_v2.rs
 src/models/audit_log_mobile_intune_enabled_setting_updated_metadata_v2.rs
 src/models/audit_log_mobile_key_archived_metadata_v2.rs
 src/models/audit_log_mobile_key_created_metadata_v2.rs
@@ -2330,6 +2333,7 @@ src/models/audit_logs_maintenance_window_updated_v1.rs
 src/models/audit_logs_maintenance_window_updated_v2.rs
 src/models/audit_logs_microsoft_entra_tenant_linked_v1.rs
 src/models/audit_logs_microsoft_entra_tenant_linked_v2.rs
+src/models/audit_logs_microsoft_entra_tenant_unlinked_v1.rs
 src/models/audit_logs_mobile_intune_enabled_setting_updated_v1.rs
 src/models/audit_logs_mobile_intune_enabled_setting_updated_v2.rs
 src/models/audit_logs_mobile_key_archived_v1.rs
