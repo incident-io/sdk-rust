@@ -296,6 +296,7 @@ docs/AuditLogReliabilityReviewSpendLimitUpdatedMetadataV2.md
 docs/AuditLogScheduleOverrideMetadataV2.md
 docs/AuditLogScimGroupSeatMappingChangedMetadataV2.md
 docs/AuditLogStatusPageApprovalRuleUpdatedMetadataV2.md
+docs/AuditLogStatusPageApprovalRuleUpdatedMetadataV2V2.md
 docs/AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2.md
 docs/AuditLogTargetV2.md
 docs/AuditLogTelemetryDataSourceAccessInheritanceChangedMetadataV2.md
@@ -724,6 +725,7 @@ docs/AuditLogsSeverityDeletedV2.md
 docs/AuditLogsSeverityUpdatedV1.md
 docs/AuditLogsSeverityUpdatedV2.md
 docs/AuditLogsStatusPageApprovalRuleUpdatedV1.md
+docs/AuditLogsStatusPageApprovalRuleUpdatedV2.md
 docs/AuditLogsStatusPageCreatedV1.md
 docs/AuditLogsStatusPageCreatedV2.md
 docs/AuditLogsStatusPageDeletedV1.md
@@ -2078,6 +2080,7 @@ src/models/audit_log_reliability_review_spend_limit_updated_metadata_v2.rs
 src/models/audit_log_schedule_override_metadata_v2.rs
 src/models/audit_log_scim_group_seat_mapping_changed_metadata_v2.rs
 src/models/audit_log_status_page_approval_rule_updated_metadata_v2.rs
+src/models/audit_log_status_page_approval_rule_updated_metadata_v2_v2.rs
 src/models/audit_log_status_page_incident_update_approval_bypassed_metadata_v2.rs
 src/models/audit_log_target_v2.rs
 src/models/audit_log_telemetry_data_source_access_inheritance_changed_metadata_v2.rs
@@ -2506,6 +2509,7 @@ src/models/audit_logs_severity_deleted_v2.rs
 src/models/audit_logs_severity_updated_v1.rs
 src/models/audit_logs_severity_updated_v2.rs
 src/models/audit_logs_status_page_approval_rule_updated_v1.rs
+src/models/audit_logs_status_page_approval_rule_updated_v2.rs
 src/models/audit_logs_status_page_created_v1.rs
 src/models/audit_logs_status_page_created_v2.rs
 src/models/audit_logs_status_page_deleted_v1.rs
