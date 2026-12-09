@@ -28,6 +28,8 @@ pub struct WorkflowV2 {
     /// Expressions that make variables available in the scope
     #[serde(rename = "expressions")]
     pub expressions: Vec<models::ExpressionV2>,
+    #[serde(rename = "failure_notification_config")]
+    pub failure_notification_config: Box<models::WorkflowFailureNotificationConfigV2>,
     /// Folder to display the workflow in
     #[serde(rename = "folder", skip_serializing_if = "Option::is_none")]
     pub folder: Option<String>,
@@ -246,6 +248,16 @@ impl WorkflowV2 {
     #[must_use]
     pub fn set_expressions(mut self, value: Vec<models::ExpressionV2>) -> Self {
         self.expressions = value;
+        self
+    }
+
+    /// Sets `failure_notification_config`.
+    #[must_use]
+    pub fn set_failure_notification_config(
+        mut self,
+        value: models::WorkflowFailureNotificationConfigV2,
+    ) -> Self {
+        self.failure_notification_config = Box::new(value);
         self
     }
 

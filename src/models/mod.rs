@@ -3248,6 +3248,8 @@ pub mod workflow_actor_v2;
 pub use self::workflow_actor_v2::WorkflowActorV2;
 pub mod workflow_delay_v2;
 pub use self::workflow_delay_v2::WorkflowDelayV2;
+pub mod workflow_failure_notification_config_v2;
+pub use self::workflow_failure_notification_config_v2::WorkflowFailureNotificationConfigV2;
 pub mod workflow_form_field_payload_v2;
 pub use self::workflow_form_field_payload_v2::WorkflowFormFieldPayloadV2;
 pub mod workflow_form_field_v2;

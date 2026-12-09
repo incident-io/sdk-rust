@@ -1697,6 +1697,7 @@ docs/WeekdayIntervalV2.md
 docs/WeekdayIntervalV3.md
 docs/WorkflowActorV2.md
 docs/WorkflowDelayV2.md
+docs/WorkflowFailureNotificationConfigV2.md
 docs/WorkflowFormFieldPayloadV2.md
 docs/WorkflowFormFieldV2.md
 docs/WorkflowRunSlimV2.md
@@ -3419,6 +3420,7 @@ src/models/weekday_interval_v2.rs
 src/models/weekday_interval_v3.rs
 src/models/workflow_actor_v2.rs
 src/models/workflow_delay_v2.rs
+src/models/workflow_failure_notification_config_v2.rs
 src/models/workflow_form_field_payload_v2.rs
 src/models/workflow_form_field_v2.rs
 src/models/workflow_run_slim_v2.rs

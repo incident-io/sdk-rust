@@ -31,6 +31,11 @@ pub struct WorkflowsUpdateWorkflowPayloadV2 {
     /// The expressions to use in the workflow
     #[serde(rename = "expressions")]
     pub expressions: Vec<models::ExpressionPayloadV2>,
+    #[serde(
+        rename = "failure_notification_config",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub failure_notification_config: Option<Box<models::WorkflowFailureNotificationConfigV2>>,
     /// Folder to display the workflow in
     #[serde(rename = "folder", skip_serializing_if = "Option::is_none")]
     pub folder: Option<String>,
@@ -102,6 +107,7 @@ impl WorkflowsUpdateWorkflowPayloadV2 {
             continue_on_step_error,
             delay: None,
             expressions,
+            failure_notification_config: None,
             folder: None,
             form_fields: None,
             include_private_escalations: None,
@@ -280,6 +286,16 @@ impl WorkflowsUpdateWorkflowPayloadV2 {
     #[must_use]
     pub fn set_expressions(mut self, value: Vec<models::ExpressionPayloadV2>) -> Self {
         self.expressions = value;
+        self
+    }
+
+    /// Sets `failure_notification_config`.
+    #[must_use]
+    pub fn set_failure_notification_config(
+        mut self,
+        value: models::WorkflowFailureNotificationConfigV2,
+    ) -> Self {
+        self.failure_notification_config = Some(Box::new(value));
         self
     }
 
