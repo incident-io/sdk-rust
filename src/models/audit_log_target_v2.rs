@@ -219,6 +219,8 @@ pub enum Type {
     TimelineItem,
     #[serde(rename = "on_call_upsell_request")]
     OnCallUpsellRequest,
+    #[serde(rename = "credit_terms_acceptance")]
+    CreditTermsAcceptance,
     /// A value this build of the SDK does not know about.
     ///
     /// The API adds enum values as a backwards-compatible change. This holds

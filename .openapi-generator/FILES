@@ -251,6 +251,7 @@ docs/AuditLogApiKeyExpiryPolicyUpdatedMetadataV2.md
 docs/AuditLogCatalogAttributeUpdatedMetadataV2.md
 docs/AuditLogCatalogAttributeUpdatedMetadataV2V2.md
 docs/AuditLogCodeRepositoryAccessedMetadataV2.md
+docs/AuditLogCreditTermsAcceptedMetadataV2.md
 docs/AuditLogEmailOtpLoginSettingUpdatedMetadataV2.md
 docs/AuditLogEntryContextV2.md
 docs/AuditLogExtensionConnectorCalledMetadataV2.md
@@ -402,6 +403,7 @@ docs/AuditLogsConnectorConfigTokenGeneratedV1.md
 docs/AuditLogsConnectorConfigTokenGeneratedV2.md
 docs/AuditLogsConnectorConfigUpdatedV1.md
 docs/AuditLogsConnectorConfigUpdatedV2.md
+docs/AuditLogsCreditTermsAcceptedV1.md
 docs/AuditLogsCustomFieldCreatedV1.md
 docs/AuditLogsCustomFieldCreatedV2.md
 docs/AuditLogsCustomFieldDeletedV1.md
@@ -2031,6 +2033,7 @@ src/models/audit_log_api_key_expiry_policy_updated_metadata_v2.rs
 src/models/audit_log_catalog_attribute_updated_metadata_v2.rs
 src/models/audit_log_catalog_attribute_updated_metadata_v2_v2.rs
 src/models/audit_log_code_repository_accessed_metadata_v2.rs
+src/models/audit_log_credit_terms_accepted_metadata_v2.rs
 src/models/audit_log_email_otp_login_setting_updated_metadata_v2.rs
 src/models/audit_log_entry_context_v2.rs
 src/models/audit_log_extension_connector_called_metadata_v2.rs
@@ -2182,6 +2185,7 @@ src/models/audit_logs_connector_config_token_generated_v1.rs
 src/models/audit_logs_connector_config_token_generated_v2.rs
 src/models/audit_logs_connector_config_updated_v1.rs
 src/models/audit_logs_connector_config_updated_v2.rs
+src/models/audit_logs_credit_terms_accepted_v1.rs
 src/models/audit_logs_custom_field_created_v1.rs
 src/models/audit_logs_custom_field_created_v2.rs
 src/models/audit_logs_custom_field_deleted_v1.rs
