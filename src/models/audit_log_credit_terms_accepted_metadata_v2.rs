@@ -20,9 +20,6 @@ pub struct AuditLogCreditTermsAcceptedMetadataV2 {
     /// The on-demand rate per credit shown when the terms were accepted
     #[serde(rename = "on_demand_rate")]
     pub on_demand_rate: String,
-    /// The version of the online terms that was accepted
-    #[serde(rename = "terms_version")]
-    pub terms_version: String,
 }
 
 impl AuditLogCreditTermsAcceptedMetadataV2 {
@@ -52,13 +49,6 @@ impl AuditLogCreditTermsAcceptedMetadataV2 {
     #[must_use]
     pub fn set_on_demand_rate(mut self, value: impl Into<String>) -> Self {
         self.on_demand_rate = value.into();
-        self
-    }
-
-    /// Sets `terms_version`.
-    #[must_use]
-    pub fn set_terms_version(mut self, value: impl Into<String>) -> Self {
-        self.terms_version = value.into();
         self
     }
 }
