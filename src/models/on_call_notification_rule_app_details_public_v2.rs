@@ -14,7 +14,7 @@ use serde::{Deserialize, Serialize};
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct OnCallNotificationRuleAppDetailsPublicV2 {
-    /// Controls the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it.
+    /// Push notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active' respects it.
     #[serde(rename = "push_notification_criticality")]
     pub push_notification_criticality: PushNotificationCriticality,
 }
@@ -31,7 +31,7 @@ impl OnCallNotificationRuleAppDetailsPublicV2 {
         Default::default()
     }
 }
-/// Controls the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it.
+/// Push notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active' respects it.
 #[derive(Clone, Debug, Eq, PartialEq, Hash, Serialize, Deserialize)]
 #[non_exhaustive]
 pub enum PushNotificationCriticality {
