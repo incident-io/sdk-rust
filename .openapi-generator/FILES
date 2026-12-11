@@ -316,6 +316,7 @@ docs/AuditLogTwilioConnectionMetadataV2.md
 docs/AuditLogUserLoggedInMetadataV2.md
 docs/AuditLogUserRoleMembershipChangedMetadataV2.md
 docs/AuditLogUserScimGroupMappingChangedMetadataV2.md
+docs/AuditLogWorkflowChangedMetadataV2.md
 docs/AuditLogWorkflowTestedMetadataV2.md
 docs/AuditLogsAccessGrantArchivedV1.md
 docs/AuditLogsAccessGrantCreatedV1.md
@@ -815,11 +816,13 @@ docs/AuditLogsUserUpdatedV1.md
 docs/AuditLogsUserUpdatedV2.md
 docs/AuditLogsWorkflowCreatedV1.md
 docs/AuditLogsWorkflowCreatedV2.md
+docs/AuditLogsWorkflowCreatedV3.md
 docs/AuditLogsWorkflowDeletedV1.md
 docs/AuditLogsWorkflowDeletedV2.md
 docs/AuditLogsWorkflowTestedV1.md
 docs/AuditLogsWorkflowUpdatedV1.md
 docs/AuditLogsWorkflowUpdatedV2.md
+docs/AuditLogsWorkflowUpdatedV3.md
 docs/CallRouteAllowedCallerV2.md
 docs/CallRouteOptionV2.md
 docs/CallRouteOptionV3.md
@@ -2104,6 +2107,7 @@ src/models/audit_log_twilio_connection_metadata_v2.rs
 src/models/audit_log_user_logged_in_metadata_v2.rs
 src/models/audit_log_user_role_membership_changed_metadata_v2.rs
 src/models/audit_log_user_scim_group_mapping_changed_metadata_v2.rs
+src/models/audit_log_workflow_changed_metadata_v2.rs
 src/models/audit_log_workflow_tested_metadata_v2.rs
 src/models/audit_logs_access_grant_archived_v1.rs
 src/models/audit_logs_access_grant_created_v1.rs
@@ -2603,11 +2607,13 @@ src/models/audit_logs_user_updated_v1.rs
 src/models/audit_logs_user_updated_v2.rs
 src/models/audit_logs_workflow_created_v1.rs
 src/models/audit_logs_workflow_created_v2.rs
+src/models/audit_logs_workflow_created_v3.rs
 src/models/audit_logs_workflow_deleted_v1.rs
 src/models/audit_logs_workflow_deleted_v2.rs
 src/models/audit_logs_workflow_tested_v1.rs
 src/models/audit_logs_workflow_updated_v1.rs
 src/models/audit_logs_workflow_updated_v2.rs
+src/models/audit_logs_workflow_updated_v3.rs
 src/models/call_route_allowed_caller_v2.rs
 src/models/call_route_option_v2.rs
 src/models/call_route_option_v3.rs
