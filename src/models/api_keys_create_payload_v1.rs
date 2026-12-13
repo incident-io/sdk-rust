@@ -163,6 +163,10 @@ pub enum RoleNames {
     IncidentAlertsLink,
     #[serde(rename = "post_incident_tasks_editor")]
     PostIncidentTasksEditor,
+    #[serde(rename = "read_connector_tools_use")]
+    ReadConnectorToolsUse,
+    #[serde(rename = "connector_tools_use")]
+    ConnectorToolsUse,
     /// A value this build of the SDK does not know about.
     ///
     /// The API adds enum values as a backwards-compatible change. This holds
