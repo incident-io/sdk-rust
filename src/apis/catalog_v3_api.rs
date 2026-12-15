@@ -27,6 +27,13 @@ pub struct CatalogV3BulkUpdateEntriesParams {
     pub catalog_bulk_update_entries_payload_v3: models::CatalogBulkUpdateEntriesPayloadV3,
 }
 
+/// struct for passing parameters to the method [`catalog_v3_bulk_upsert_entries`]
+#[derive(Clone, Debug)]
+#[non_exhaustive]
+pub struct CatalogV3BulkUpsertEntriesParams {
+    pub catalog_bulk_upsert_entries_payload_v3: models::CatalogBulkUpsertEntriesPayloadV3,
+}
+
 /// struct for passing parameters to the method [`catalog_v3_create_entry`]
 #[derive(Clone, Debug)]
 #[non_exhaustive]
@@ -161,6 +168,28 @@ pub enum CatalogV3BulkArchiveEntriesError {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(untagged)]
 pub enum CatalogV3BulkUpdateEntriesError {
+    Status400(models::ErrorResponse),
+    Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
+    Status403(models::ErrorResponse),
+    Status404(models::ErrorResponse),
+    Status405(models::ErrorResponse),
+    Status406(models::ErrorResponse),
+    Status408(models::ErrorResponse),
+    Status409(models::ErrorResponse),
+    Status412(models::ErrorResponse),
+    Status413(models::ErrorResponse),
+    Status422(models::ErrorResponse),
+    Status429(models::ErrorResponse),
+    Status500(models::ErrorResponse),
+    UnknownValue(serde_json::Value),
+}
+
+/// struct for typed errors of method [`catalog_v3_bulk_upsert_entries`]
+#[non_exhaustive]
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(untagged)]
+pub enum CatalogV3BulkUpsertEntriesError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
     Status402(models::ErrorResponse),
@@ -518,6 +547,48 @@ pub async fn catalog_v3_bulk_update_entries(
             serde_json::from_str::<models::ErrorResponse>(&content)
                 .ok()
                 .map(|body| CatalogV3BulkUpdateEntriesError::from_status(status.as_u16(), body));
+        Err(Error::ResponseError(ResponseContent {
+            status,
+            content,
+            entity,
+        }))
+    }
+}
+
+/// Create or update up to 250 entries of one catalog type in a single request, matching them to existing entries by external_id.  An entry whose external_id matches an existing entry of the type, including an archived one, updates that entry and unarchives it. Restoring an archived entry needs permission to set every attribute of the type, such as team membership. Any other entry is created. Updates replace the entry's name and attribute values, but keep its existing aliases and rank when you omit them. An entry that matches an existing entry and changes nothing is not written, so you can send entries that have not changed.  Either every entry is written, or none are. If any entry can't be written, for example because two entries share an external_id or it sets an attribute you can't change, the request fails with a validation error. When one entry causes the error, its field names that entry by its index, such as entries.3.name. An alias that is already used by another entry fails with the field entries.alias.
+pub async fn catalog_v3_bulk_upsert_entries(
+    configuration: &configuration::Configuration,
+    params: CatalogV3BulkUpsertEntriesParams,
+) -> Result<(), Error<CatalogV3BulkUpsertEntriesError>> {
+    let uri_str = format!(
+        "{}/v3/catalog_entries/actions/bulk_upsert",
+        configuration.base_path
+    );
+    let mut req_builder = configuration
+        .client
+        .request(reqwest::Method::POST, &uri_str);
+
+    if let Some(ref user_agent) = configuration.user_agent {
+        req_builder = req_builder.header(reqwest::header::USER_AGENT, user_agent.clone());
+    }
+    if let Some(ref token) = configuration.bearer_access_token {
+        req_builder = req_builder.bearer_auth(token.to_owned());
+    };
+    req_builder = req_builder.json(&params.catalog_bulk_upsert_entries_payload_v3);
+
+    let req = req_builder.build()?;
+    let resp = configuration.client.execute(req).await?;
+
+    let status = resp.status();
+
+    if !status.is_client_error() && !status.is_server_error() {
+        Ok(())
+    } else {
+        let content = resp.text().await?;
+        let entity: Option<CatalogV3BulkUpsertEntriesError> =
+            serde_json::from_str::<models::ErrorResponse>(&content)
+                .ok()
+                .map(|body| CatalogV3BulkUpsertEntriesError::from_status(status.as_u16(), body));
         Err(Error::ResponseError(ResponseContent {
             status,
             content,
@@ -1174,6 +1245,29 @@ impl CatalogV3BulkUpdateEntriesParams {
     }
 }
 
+impl CatalogV3BulkUpsertEntriesParams {
+    /// The required parameters. Set the optional ones with the
+    /// `set_*` methods below.
+    #[must_use]
+    pub fn new(
+        catalog_bulk_upsert_entries_payload_v3: models::CatalogBulkUpsertEntriesPayloadV3,
+    ) -> Self {
+        Self {
+            catalog_bulk_upsert_entries_payload_v3,
+        }
+    }
+
+    /// Sets `catalog_bulk_upsert_entries_payload_v3`.
+    #[must_use]
+    pub fn set_catalog_bulk_upsert_entries_payload_v3(
+        mut self,
+        value: models::CatalogBulkUpsertEntriesPayloadV3,
+    ) -> Self {
+        self.catalog_bulk_upsert_entries_payload_v3 = value;
+        self
+    }
+}
+
 impl CatalogV3CreateEntryParams {
     /// The required parameters. Set the optional ones with the
     /// `set_*` methods below.
@@ -1486,6 +1580,33 @@ impl CatalogV3BulkArchiveEntriesError {
 }
 
 impl CatalogV3BulkUpdateEntriesError {
+    /// The variant matching the response's HTTP status.
+    ///
+    /// Not `serde`: every variant holds the same type and the enum
+    /// is `#[serde(untagged)]`, so deserializing would always return
+    /// the lowest status code the endpoint documents.
+    fn from_status(status: u16, body: models::ErrorResponse) -> Self {
+        match status {
+            400 => Self::Status400(body),
+            401 => Self::Status401(body),
+            402 => Self::Status402(body),
+            403 => Self::Status403(body),
+            404 => Self::Status404(body),
+            405 => Self::Status405(body),
+            406 => Self::Status406(body),
+            408 => Self::Status408(body),
+            409 => Self::Status409(body),
+            412 => Self::Status412(body),
+            413 => Self::Status413(body),
+            422 => Self::Status422(body),
+            429 => Self::Status429(body),
+            500 => Self::Status500(body),
+            _ => Self::UnknownValue(serde_json::to_value(body).unwrap_or(serde_json::Value::Null)),
+        }
+    }
+}
+
+impl CatalogV3BulkUpsertEntriesError {
     /// The variant matching the response's HTTP status.
     ///
     /// Not `serde`: every variant holds the same type and the enum

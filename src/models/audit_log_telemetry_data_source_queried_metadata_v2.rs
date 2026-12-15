@@ -14,7 +14,7 @@ use serde::{Deserialize, Serialize};
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct AuditLogTelemetryDataSourceQueriedMetadataV2 {
-    /// The data source's access mode at query time (default, restricted)
+    /// Deprecated: always default. Access grants decide who can query a data source.
     #[serde(rename = "access_mode")]
     pub access_mode: String,
     /// The investigation the query ran for, when investigation-driven

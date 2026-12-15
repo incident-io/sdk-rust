@@ -823,6 +823,7 @@ docs/AuditLogsWorkflowTestedV1.md
 docs/AuditLogsWorkflowUpdatedV1.md
 docs/AuditLogsWorkflowUpdatedV2.md
 docs/AuditLogsWorkflowUpdatedV3.md
+docs/BulkUpsertEntryPayloadV3.md
 docs/CallRouteAllowedCallerV2.md
 docs/CallRouteOptionV2.md
 docs/CallRouteOptionV3.md
@@ -879,6 +880,7 @@ docs/CallTranscriptEntriesV2Api.md
 docs/CallTranscriptEntryV2.md
 docs/CatalogBulkArchiveEntriesPayloadV3.md
 docs/CatalogBulkUpdateEntriesPayloadV3.md
+docs/CatalogBulkUpsertEntriesPayloadV3.md
 docs/CatalogCreateEntryPayloadV2.md
 docs/CatalogCreateEntryPayloadV3.md
 docs/CatalogCreateEntryResultV2.md
@@ -2614,6 +2616,7 @@ src/models/audit_logs_workflow_tested_v1.rs
 src/models/audit_logs_workflow_updated_v1.rs
 src/models/audit_logs_workflow_updated_v2.rs
 src/models/audit_logs_workflow_updated_v3.rs
+src/models/bulk_upsert_entry_payload_v3.rs
 src/models/call_route_allowed_caller_v2.rs
 src/models/call_route_option_v2.rs
 src/models/call_route_option_v3.rs
@@ -2666,6 +2669,7 @@ src/models/call_transcript_entries_list_result_v2.rs
 src/models/call_transcript_entry_v2.rs
 src/models/catalog_bulk_archive_entries_payload_v3.rs
 src/models/catalog_bulk_update_entries_payload_v3.rs
+src/models/catalog_bulk_upsert_entries_payload_v3.rs
 src/models/catalog_create_entry_payload_v2.rs
 src/models/catalog_create_entry_payload_v3.rs
 src/models/catalog_create_entry_result_v2.rs
