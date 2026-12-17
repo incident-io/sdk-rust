@@ -117,6 +117,8 @@ pub enum ElementType {
     AnnounceRetroIncident,
     #[serde(rename = "enter_post_incident_flow")]
     EnterPostIncidentFlow,
+    #[serde(rename = "create_retro_incident_channel")]
+    CreateRetroIncidentChannel,
     #[serde(rename = "investigation_feedback")]
     InvestigationFeedback,
     /// A value this build of the SDK does not know about.
