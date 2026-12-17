@@ -244,6 +244,7 @@ docs/AuditLogAccessGrantChangedMetadataV2.md
 docs/AuditLogAccessGrantSettingChangedMetadataV2.md
 docs/AuditLogActorMetadataV2.md
 docs/AuditLogActorV2.md
+docs/AuditLogAlertRuleChangedMetadataV2.md
 docs/AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2.md
 docs/AuditLogAnnouncementRuleMetadataV2.md
 docs/AuditLogApiKeyExpiryMetadataV2.md
@@ -349,8 +350,10 @@ docs/AuditLogsAlertRouteDeletedV2.md
 docs/AuditLogsAlertRouteUpdatedV1.md
 docs/AuditLogsAlertRouteUpdatedV2.md
 docs/AuditLogsAlertRuleCreatedV1.md
+docs/AuditLogsAlertRuleCreatedV2.md
 docs/AuditLogsAlertRuleDeletedV1.md
 docs/AuditLogsAlertRuleUpdatedV1.md
+docs/AuditLogsAlertRuleUpdatedV2.md
 docs/AuditLogsAlertSchemaUpdatedV1.md
 docs/AuditLogsAlertSchemaUpdatedV2.md
 docs/AuditLogsAlertScrubbedV1.md
@@ -2039,6 +2042,7 @@ src/models/audit_log_access_grant_changed_metadata_v2.rs
 src/models/audit_log_access_grant_setting_changed_metadata_v2.rs
 src/models/audit_log_actor_metadata_v2.rs
 src/models/audit_log_actor_v2.rs
+src/models/audit_log_alert_rule_changed_metadata_v2.rs
 src/models/audit_log_announcement_post_template_owning_teams_metadata_v2.rs
 src/models/audit_log_announcement_rule_metadata_v2.rs
 src/models/audit_log_api_key_expiry_metadata_v2.rs
@@ -2144,8 +2148,10 @@ src/models/audit_logs_alert_route_deleted_v2.rs
 src/models/audit_logs_alert_route_updated_v1.rs
 src/models/audit_logs_alert_route_updated_v2.rs
 src/models/audit_logs_alert_rule_created_v1.rs
+src/models/audit_logs_alert_rule_created_v2.rs
 src/models/audit_logs_alert_rule_deleted_v1.rs
 src/models/audit_logs_alert_rule_updated_v1.rs
+src/models/audit_logs_alert_rule_updated_v2.rs
 src/models/audit_logs_alert_schema_updated_v1.rs
 src/models/audit_logs_alert_schema_updated_v2.rs
 src/models/audit_logs_alert_scrubbed_v1.rs
