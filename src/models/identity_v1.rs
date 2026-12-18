@@ -159,6 +159,8 @@ pub enum Roles {
     ReadConnectorToolsUse,
     #[serde(rename = "connector_tools_use")]
     ConnectorToolsUse,
+    #[serde(rename = "code_viewer")]
+    CodeViewer,
     /// A value this build of the SDK does not know about.
     ///
     /// The API adds enum values as a backwards-compatible change. This holds
