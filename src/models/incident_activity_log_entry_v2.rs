@@ -159,6 +159,8 @@ pub enum Type {
     MicrosoftTeamsMessage,
     #[serde(rename = "microsoft_teams_announcement_reply")]
     MicrosoftTeamsAnnouncementReply,
+    #[serde(rename = "slack_declare_thread_message")]
+    SlackDeclareThreadMessage,
     #[serde(rename = "incident_call_transcript_message")]
     IncidentCallTranscriptMessage,
     #[serde(rename = "incident_call_transcript_summary_generated")]
