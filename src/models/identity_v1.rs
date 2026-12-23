@@ -149,6 +149,10 @@ pub enum Roles {
     UsersViewer,
     #[serde(rename = "access_control_manage")]
     AccessControlManage,
+    #[serde(rename = "access_groups_manage")]
+    AccessGroupsManage,
+    #[serde(rename = "access_grants_manage")]
+    AccessGrantsManage,
     #[serde(rename = "audit_logs_viewer")]
     AuditLogsViewer,
     #[serde(rename = "incident_alerts_link")]
