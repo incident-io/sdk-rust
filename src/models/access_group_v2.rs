@@ -11,7 +11,7 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// AccessGroupV2 : An access group is a named group of users. Access grants give a group its privileges, and every member of the group gets them.  Every organisation has base groups (Owner, Admin and Standard), which can be listed and granted privileges but not changed or deleted. Membership is managed in the dashboard or through SCIM, not through this API.
+/// AccessGroupV2 : An access group is a named group of users. Access grants give a group its permissions, and every member of the group gets them.  Every organisation has base groups (Owner, Admin and Standard), which can be listed and granted permissions but not changed or deleted. Membership is managed in the dashboard or through SCIM, not through this API.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 #[non_exhaustive]
 pub struct AccessGroupV2 {
