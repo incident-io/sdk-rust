@@ -144,6 +144,8 @@ pub enum Name {
     AccessGroupsManage,
     #[serde(rename = "access_grants_manage")]
     AccessGrantsManage,
+    #[serde(rename = "agent_principals_manage")]
+    AgentPrincipalsManage,
     #[serde(rename = "audit_logs_viewer")]
     AuditLogsViewer,
     #[serde(rename = "incident_alerts_link")]
