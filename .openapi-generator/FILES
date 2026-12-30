@@ -269,6 +269,7 @@ docs/AuditLogIncidentTypeDefaultTeamsMetadataV2.md
 docs/AuditLogIncidentUpdateConfigUpdatedMetadataV2.md
 docs/AuditLogIntegrationUpdatedMetadataV2.md
 docs/AuditLogInvestigationConfigUpdatedMetadataV2.md
+docs/AuditLogInvestigationConfigUpdatedMetadataV3V2.md
 docs/AuditLogInvestigationTriggerMetadataV2.md
 docs/AuditLogIpAllowlistUpdatedMetadataV2.md
 docs/AuditLogMicrosoftEntraTenantLinkedMetadataV2.md
@@ -551,6 +552,7 @@ docs/AuditLogsInternalStatusPageUpdatedV1.md
 docs/AuditLogsInternalStatusPageUpdatedV2.md
 docs/AuditLogsInvestigationConfigUpdatedV1.md
 docs/AuditLogsInvestigationConfigUpdatedV2.md
+docs/AuditLogsInvestigationConfigUpdatedV3.md
 docs/AuditLogsInvestigationTriggerCreatedV1.md
 docs/AuditLogsInvestigationTriggerCreatedV2.md
 docs/AuditLogsInvestigationTriggerDeletedV1.md
@@ -2071,6 +2073,7 @@ src/models/audit_log_incident_type_default_teams_metadata_v2.rs
 src/models/audit_log_incident_update_config_updated_metadata_v2.rs
 src/models/audit_log_integration_updated_metadata_v2.rs
 src/models/audit_log_investigation_config_updated_metadata_v2.rs
+src/models/audit_log_investigation_config_updated_metadata_v3_v2.rs
 src/models/audit_log_investigation_trigger_metadata_v2.rs
 src/models/audit_log_ip_allowlist_updated_metadata_v2.rs
 src/models/audit_log_microsoft_entra_tenant_linked_metadata_v2.rs
@@ -2353,6 +2356,7 @@ src/models/audit_logs_internal_status_page_updated_v1.rs
 src/models/audit_logs_internal_status_page_updated_v2.rs
 src/models/audit_logs_investigation_config_updated_v1.rs
 src/models/audit_logs_investigation_config_updated_v2.rs
+src/models/audit_logs_investigation_config_updated_v3.rs
 src/models/audit_logs_investigation_trigger_created_v1.rs
 src/models/audit_logs_investigation_trigger_created_v2.rs
 src/models/audit_logs_investigation_trigger_deleted_v1.rs
