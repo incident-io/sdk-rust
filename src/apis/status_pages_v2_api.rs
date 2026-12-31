@@ -61,6 +61,16 @@ pub struct StatusPagesV2DeleteStatusPageMaintenanceParams {
     pub status_page_maintenance_id: String,
 }
 
+/// struct for passing parameters to the method [`status_pages_v2_link_incidents_to_status_page_incident`]
+#[derive(Clone, Debug)]
+#[non_exhaustive]
+pub struct StatusPagesV2LinkIncidentsToStatusPageIncidentParams {
+    /// ID of the status page incident
+    pub status_page_incident_id: String,
+    pub status_pages_link_incidents_to_status_page_incident_payload_v2:
+        models::StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2,
+}
+
 /// struct for passing parameters to the method [`status_pages_v2_list_status_page_incidents`]
 #[derive(Clone, Debug)]
 #[non_exhaustive]
@@ -306,6 +316,28 @@ pub enum StatusPagesV2CreateStatusPageRetrospectiveIncidentError {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(untagged)]
 pub enum StatusPagesV2DeleteStatusPageMaintenanceError {
+    Status400(models::ErrorResponse),
+    Status401(models::ErrorResponse),
+    Status402(models::ErrorResponse),
+    Status403(models::ErrorResponse),
+    Status404(models::ErrorResponse),
+    Status405(models::ErrorResponse),
+    Status406(models::ErrorResponse),
+    Status408(models::ErrorResponse),
+    Status409(models::ErrorResponse),
+    Status412(models::ErrorResponse),
+    Status413(models::ErrorResponse),
+    Status422(models::ErrorResponse),
+    Status429(models::ErrorResponse),
+    Status500(models::ErrorResponse),
+    UnknownValue(serde_json::Value),
+}
+
+/// struct for typed errors of method [`status_pages_v2_link_incidents_to_status_page_incident`]
+#[non_exhaustive]
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(untagged)]
+pub enum StatusPagesV2LinkIncidentsToStatusPageIncidentError {
     Status400(models::ErrorResponse),
     Status401(models::ErrorResponse),
     Status402(models::ErrorResponse),
@@ -898,6 +930,69 @@ pub async fn status_pages_v2_delete_status_page_maintenance(
         .map(|body| {
             StatusPagesV2DeleteStatusPageMaintenanceError::from_status(status.as_u16(), body)
         });
+        Err(Error::ResponseError(ResponseContent {
+            status,
+            content,
+            entity,
+        }))
+    }
+}
+
+/// Link incidents to a status page incident.  Each linked incident's channel gets a message saying the status page incident is linked. Linking an incident that's already linked does nothing.  Linking an incident that was merged into another incident links that other incident too.  This endpoint requires an API key with the \"Create status page incidents, status page maintenance windows, and publish status page updates\" scope.
+pub async fn status_pages_v2_link_incidents_to_status_page_incident(
+    configuration: &configuration::Configuration,
+    params: StatusPagesV2LinkIncidentsToStatusPageIncidentParams,
+) -> Result<
+    models::StatusPagesLinkIncidentsToStatusPageIncidentResultV2,
+    Error<StatusPagesV2LinkIncidentsToStatusPageIncidentError>,
+> {
+    let uri_str = format!(
+        "{}/v2/status_page_incidents/{status_page_incident_id}/actions/link_incidents",
+        configuration.base_path,
+        status_page_incident_id = crate::apis::urlencode(params.status_page_incident_id)
+    );
+    let mut req_builder = configuration
+        .client
+        .request(reqwest::Method::POST, &uri_str);
+
+    if let Some(ref user_agent) = configuration.user_agent {
+        req_builder = req_builder.header(reqwest::header::USER_AGENT, user_agent.clone());
+    }
+    if let Some(ref token) = configuration.bearer_access_token {
+        req_builder = req_builder.bearer_auth(token.to_owned());
+    };
+    req_builder =
+        req_builder.json(&params.status_pages_link_incidents_to_status_page_incident_payload_v2);
+
+    let req = req_builder.build()?;
+    let resp = configuration.client.execute(req).await?;
+
+    let status = resp.status();
+    let content_type = resp
+        .headers()
+        .get("content-type")
+        .and_then(|v| v.to_str().ok())
+        .unwrap_or("application/octet-stream");
+    let content_type = super::ContentType::from(content_type);
+
+    if !status.is_client_error() && !status.is_server_error() {
+        let content = resp.text().await?;
+        match content_type {
+            ContentType::Json => serde_path_to_error::deserialize(&mut serde_json::Deserializer::from_str(&content)).map_err(Error::from),
+            ContentType::Text => return Err(Error::from(serde_json::Error::custom("Received `text/plain` content type response that cannot be converted to `models::StatusPagesLinkIncidentsToStatusPageIncidentResultV2`"))),
+            ContentType::Unsupported(unknown_type) => return Err(Error::from(serde_json::Error::custom(format!("Received `{unknown_type}` content type response that cannot be converted to `models::StatusPagesLinkIncidentsToStatusPageIncidentResultV2`")))),
+        }
+    } else {
+        let content = resp.text().await?;
+        let entity: Option<StatusPagesV2LinkIncidentsToStatusPageIncidentError> =
+            serde_json::from_str::<models::ErrorResponse>(&content)
+                .ok()
+                .map(|body| {
+                    StatusPagesV2LinkIncidentsToStatusPageIncidentError::from_status(
+                        status.as_u16(),
+                        body,
+                    )
+                });
         Err(Error::ResponseError(ResponseContent {
             status,
             content,
@@ -1691,6 +1786,38 @@ impl StatusPagesV2DeleteStatusPageMaintenanceParams {
     }
 }
 
+impl StatusPagesV2LinkIncidentsToStatusPageIncidentParams {
+    /// The required parameters. Set the optional ones with the
+    /// `set_*` methods below.
+    #[must_use]
+    pub fn new(
+        status_page_incident_id: impl Into<String>,
+        status_pages_link_incidents_to_status_page_incident_payload_v2: models::StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2,
+    ) -> Self {
+        Self {
+            status_page_incident_id: status_page_incident_id.into(),
+            status_pages_link_incidents_to_status_page_incident_payload_v2,
+        }
+    }
+
+    /// Sets `status_page_incident_id`.
+    #[must_use]
+    pub fn set_status_page_incident_id(mut self, value: impl Into<String>) -> Self {
+        self.status_page_incident_id = value.into();
+        self
+    }
+
+    /// Sets `status_pages_link_incidents_to_status_page_incident_payload_v2`.
+    #[must_use]
+    pub fn set_status_pages_link_incidents_to_status_page_incident_payload_v2(
+        mut self,
+        value: models::StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2,
+    ) -> Self {
+        self.status_pages_link_incidents_to_status_page_incident_payload_v2 = value;
+        self
+    }
+}
+
 impl StatusPagesV2ListStatusPageIncidentsParams {
     /// The required parameters. Set the optional ones with the
     /// `set_*` methods below.
@@ -2216,6 +2343,33 @@ impl StatusPagesV2CreateStatusPageRetrospectiveIncidentError {
 }
 
 impl StatusPagesV2DeleteStatusPageMaintenanceError {
+    /// The variant matching the response's HTTP status.
+    ///
+    /// Not `serde`: every variant holds the same type and the enum
+    /// is `#[serde(untagged)]`, so deserializing would always return
+    /// the lowest status code the endpoint documents.
+    fn from_status(status: u16, body: models::ErrorResponse) -> Self {
+        match status {
+            400 => Self::Status400(body),
+            401 => Self::Status401(body),
+            402 => Self::Status402(body),
+            403 => Self::Status403(body),
+            404 => Self::Status404(body),
+            405 => Self::Status405(body),
+            406 => Self::Status406(body),
+            408 => Self::Status408(body),
+            409 => Self::Status409(body),
+            412 => Self::Status412(body),
+            413 => Self::Status413(body),
+            422 => Self::Status422(body),
+            429 => Self::Status429(body),
+            500 => Self::Status500(body),
+            _ => Self::UnknownValue(serde_json::to_value(body).unwrap_or(serde_json::Value::Null)),
+        }
+    }
+}
+
+impl StatusPagesV2LinkIncidentsToStatusPageIncidentError {
     /// The variant matching the response's HTTP status.
     ///
     /// Not `serde`: every variant holds the same type and the enum
