@@ -20,6 +20,9 @@ pub struct StatusPagesCreateStatusPageIncidentPayloadV2 {
     /// A unique key to de-duplicate requests. If you send a request with an idempotency_key that was already used, the original response will be returned.
     #[serde(rename = "idempotency_key")]
     pub idempotency_key: String,
+    /// ID of an incident to link to this status page incident.
+    #[serde(rename = "incident_id", skip_serializing_if = "Option::is_none")]
+    pub incident_id: Option<String>,
     /// Current status for this status page incident
     #[serde(rename = "incident_status")]
     pub incident_status: IncidentStatus,
@@ -49,6 +52,7 @@ impl StatusPagesCreateStatusPageIncidentPayloadV2 {
         StatusPagesCreateStatusPageIncidentPayloadV2 {
             component_statuses: None,
             idempotency_key: idempotency_key.into(),
+            incident_id: None,
             incident_status,
             message: message.into(),
             name: name.into(),
@@ -101,6 +105,13 @@ impl StatusPagesCreateStatusPageIncidentPayloadV2 {
     #[must_use]
     pub fn set_idempotency_key(mut self, value: impl Into<String>) -> Self {
         self.idempotency_key = value.into();
+        self
+    }
+
+    /// Sets `incident_id`.
+    #[must_use]
+    pub fn set_incident_id(mut self, value: impl Into<String>) -> Self {
+        self.incident_id = Some(value.into());
         self
     }
 
